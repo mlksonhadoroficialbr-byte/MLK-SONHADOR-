@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PACK +200 WALLPAPERS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #050505;
+    color: #fff;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.hero img {
+    width: 100%;
+    display: block;
+}
+
+/* CARD PREÇO ULTRA */
+.price-card {
+    background: #000;
+    border: 2px solid #00ff88;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 0 30px rgba(0,255,136,0.4);
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 10px #00ff88; }
+    to { box-shadow: 0 0 40px #00ff88; }
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 22px;
+}
+
+.price-new {
+    font-size: 55px;
+    font-weight: 900;
+    color: #00ff88;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+.discount {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #ff4444;
+    font-weight: bold;
+}
+
+/* TEXTO VSL */
+.vsl-text {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.vsl-text strong {
+    color: #00ff88;
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 18px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    background: #00ff88;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 0 25px #00ff88;
+    animation: pulseBtn 1.3s infinite;
+}
+
+@keyframes pulseBtn {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.07); }
+    100% { transform: scale(1); }
+}
+
+/* VIDEO REELS */
+.video-wrapper {
+    position: relative;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 9/16;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* PLAY */
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,255,136,0.9);
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.play-button:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    border-left: 18px solid #000;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+}
+
+/* CARD NORMAL */
+.card {
+    background: #0b0b0b;
+    border: 1px solid #00ff88;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 0 20px rgba(0,255,136,0.2);
+}
+
+.section-title {
+    font-size: 22px;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+/* FAQ */
+.faq {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #00ff88;
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.faq-question {
+    font-weight: bold;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    color: #ccc;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 200px;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <img src="img1.png">
+    <img src="img2.png">
+</div>
+
+<div class="container">
+
+<h1>PACK COM +200 WALLPAPERS PRONTOS</h1>
+
+<div class="price-card">
+    <p class="price-old">De R$67,90</p>
+    <p class="price-new">R$19,90</p>
+    <p class="discount">acesso liberado hoje com desconto</p>
+</div>
+
+<div class="vsl-text">
+Você provavelmente já tentou postar conteúdo e <strong>não teve resultado</strong>.
+
+Perde tempo procurando imagens… não chama atenção… não cresce…
+
+Enquanto isso, outras pessoas estão usando conteúdos prontos e <strong>crescendo rápido</strong>.
+
+Esse pack elimina tudo isso.
+
+Você recebe tudo pronto… usa em minutos… ou até revende.
+
+<strong>Ou você começa agora… ou continua parado.</strong>
+</div>
+
+<div class="video-wrapper">
+    <div class="video-container">
+        <video id="video">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="play-button" onclick="playVideo()"></div>
+    </div>
+</div>
+
+<a href="https://pay.cakto.com.br/9tqk8sk_867153" class="btn">QUERO ACESSAR AGORA</a>
+
+<div class="section-title">O QUE VOCÊ RECEBE</div>
+
+<div class="card">
+<p>+200 wallpapers em alta qualidade</p>
+<p>Prontos para uso imediato</p>
+<p>Conteúdo que chama atenção</p>
+<p>Possibilidade de revenda</p>
+</div>
+
+<div class="section-title">FAQ</div>
+
+<div class="faq">
+
+<div class="faq-item">
+<div class="faq-question">Como recebo o acesso?</div>
+<div class="faq-answer">Você recebe imediatamente após o pagamento.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Posso vender?</div>
+<div class="faq-answer">Sim, pode usar para gerar renda.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Funciona no celular?</div>
+<div class="faq-answer">Sim, totalmente compatível.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Preciso saber editar?</div>
+<div class="faq-answer">Não, já está tudo pronto.</div>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function playVideo() {
+    var video = document.getElementById("video");
+    video.play();
+    document.querySelector(".play-button").style.display = "none";
+}
+
+document.querySelectorAll(".faq-item").forEach(item => {
+    item.addEventListener("click", () => {
+        item.classList.toggle("active");
+    });
+});
+</script>
+
+</body>
+</html>
